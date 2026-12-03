@@ -161,3 +161,5 @@ h1,h2,h3{overflow-wrap:anywhere}
 .pinfo .promo{font-size:14px;margin:6px 0 0;padding:8px 12px;border-radius:12px;background:#f3eefe;color:#3b2a7a;display:inline-block}
 .pinfo .promo b{letter-spacing:.5px}
 @media(max-width:560px){.pinfo .btn.lg{display:block;text-align:center;margin:0 0 10px!important}}
+
+.pd-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:8px 0 16px}.pd-shots figure{margin:0}.pd-shots img{width:100%;height:auto;border:1px solid #ddd;border-radius:8px}.pd-shots figcaption{font-size:.85em;opacity:.8}
