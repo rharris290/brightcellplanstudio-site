@@ -191,3 +191,11 @@ h1,h2,h3{overflow-wrap:anywhere}
 @media(max-width:600px){.hb-hi{grid-template-columns:1fr;padding:22px 18px}}
 .hb-start .hb-hsearch{box-shadow:inset 0 0 0 2px var(--line)}.hb-start .hb-quick a{color:var(--ink);background:#fff;border:1px solid var(--line)}.hb-start .hb-quick a:hover{background:#efeafd}
 .hb-wtb-sec .wtb{margin:0}
+
+/* etsy shop review Dec 4 2026 */
+.erv{margin-top:2.4rem}
+.erv .erv-rate{margin:8px 0 6px}
+.erv-quote{margin:8px 0 10px;font-size:17px;line-height:1.6;color:var(--ink)}
+.erv-by{margin:0 0 10px;color:var(--muted);font-size:14.5px}
+.erv-link{margin:0}
+.erv-link a{color:var(--a1);font-weight:700}
