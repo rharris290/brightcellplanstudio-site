@@ -204,3 +204,10 @@ h1,h2,h3{overflow-wrap:anywhere}
 .upg{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:28px 0;padding:22px 26px;border:1px solid var(--line,#e5e7eb);border-radius:16px;background:linear-gradient(135deg,#f6f4ff,#eef6ff)}
 .upg h3{margin:4px 0 6px;font-size:22px}.upg h3 small{font-size:15px;font-weight:600;color:var(--muted,#555);margin-left:6px}.upg p{margin:0;max-width:640px;color:var(--muted,#444)}
 .upg-k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--a1,#5b4bdb)}
+
+/* Launch sale (Dec 5, 2026): regular price struck through, sale price after it */
+.price s.was,.sr em s.was,.upg h3 small s.was{-webkit-text-fill-color:var(--muted,#6b6b80);color:var(--muted,#6b6b80);font-weight:600;font-size:.8em;margin-right:5px;text-decoration:line-through;text-decoration-thickness:1.5px}
+.price:has(s.was){display:inline-block;line-height:1.2}.price:has(s.was) s.was{display:block;margin:0;font-size:.72em}
+.bigprice s.was{font-size:.6em;font-weight:600;color:var(--muted,#6b6b80);margin-right:10px;text-decoration:line-through;text-decoration-thickness:2px}
+.sale-tag{display:inline-block;background:#fde8f1;color:#b4145f;font-weight:700;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-right:8px;vertical-align:1px}
+.pinfo .salenote{font-size:14px;color:#3b3b4f;margin:-2px 0 8px}

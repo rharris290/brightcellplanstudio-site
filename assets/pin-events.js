@@ -28,7 +28,9 @@
     const scope = (el && el.closest && el.closest('.pinfo, .card, .prod')) || document;
     const node = scope.querySelector('.bigprice, .price');
     if (!node) return null;
-    const match = node.textContent.replace(/,/g, '').match(/(\d+(?:\.\d+)?)/);
+    const dp = node.getAttribute && node.getAttribute('data-price');
+    const tc = node.cloneNode(true); tc.querySelectorAll('s, .sale-tag').forEach((x) => x.remove());
+    const match = (dp || tc.textContent).replace(/,/g, '').match(/(\d+(?:\.\d+)?)/);
     if (!match) return null;
     const value = Number(match[1]);
     return Number.isFinite(value) ? value : null;

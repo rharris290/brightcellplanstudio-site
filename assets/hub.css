@@ -86,3 +86,6 @@
 .hb-erv .erv-by{margin:0 0 8px;color:var(--muted)}
 .hb-erv .erv-item{margin:0;font-size:14.5px;color:var(--muted);max-width:640px}
 .hb-erv .erv-item a{color:var(--a1);font-weight:700}
+
+/* Launch sale (Dec 5, 2026) */
+.hb-meta b s.was{font-size:12px;font-weight:500;color:var(--muted);margin-right:5px;text-decoration:line-through}
