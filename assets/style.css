@@ -199,3 +199,8 @@ h1,h2,h3{overflow-wrap:anywhere}
 .erv-by{margin:0 0 10px;color:var(--muted);font-size:14.5px}
 .erv-link{margin:0}
 .erv-link a{color:var(--a1);font-weight:700}
+
+/* upgrade callout Dec 4 2026 */
+.upg{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:28px 0;padding:22px 26px;border:1px solid var(--line,#e5e7eb);border-radius:16px;background:linear-gradient(135deg,#f6f4ff,#eef6ff)}
+.upg h3{margin:4px 0 6px;font-size:22px}.upg h3 small{font-size:15px;font-weight:600;color:var(--muted,#555);margin-left:6px}.upg p{margin:0;max-width:640px;color:var(--muted,#444)}
+.upg-k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--a1,#5b4bdb)}
