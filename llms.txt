@@ -68,3 +68,12 @@ If a ready-made template is not the right fit, Ricardo takes on custom projects.
 - [Privacy policy](https://brightcellplanstudio.com/privacy.html)
 - [Terms of sale](https://brightcellplanstudio.com/terms.html)
 
+## Blog
+
+- [Blog](https://brightcellplanstudio.com/blog/): practical how-to posts.
+- [How to Make a Simple Monthly Budget in Google Sheets](https://brightcellplanstudio.com/blog/monthly-budget-google-sheets/): Build a monthly budget in Google Sheets in about an hour. List income, bills and spending, add three formulas, then check in weekly. Step by step.
+- [Easy Invoicing for Small Businesses: A Step-by-Step Setup](https://brightcellplanstudio.com/blog/easy-invoicing-small-business/): Set up invoicing you can keep up with: what to put on an invoice, how to number and track them, and how to chase late payments politely.
+- [Bookkeeping Basics for Side Hustles](https://brightcellplanstudio.com/blog/bookkeeping-basics-side-hustle/): A plain-English bookkeeping routine for a side hustle: separate your money, log income and expenses weekly, track mileage, and be ready for tax time.
+- [Meal Planning for a Busy Week](https://brightcellplanstudio.com/blog/meal-planning-busy-week/): A realistic way to plan the week's dinners: check your calendar, plan five meals not seven, build the grocery list by aisle, and prep once.
+- [How to Use a Digital Planner on an iPad or Samsung Tablet](https://brightcellplanstudio.com/blog/digital-planner-ipad-samsung-tablet/): Pick the right edition for your iPad or Samsung Galaxy Tab, open the planner in a PDF note app, test the links, and build a daily planning habit.
+- [Planning an Event Step by Step](https://brightcellplanstudio.com/blog/plan-an-event-step-by-step/): A calm, step-by-step way to plan a party, shower or gathering: set the basics and budget, shortlist venues, track guests and vendors, and run the day.
