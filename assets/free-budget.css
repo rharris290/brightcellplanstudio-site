@@ -62,3 +62,7 @@
 @media(max-width:600px){
   .lp-shots img,.lp-hero .hero-img img{width:100%;height:auto}
 }
+
+/* Facebook community links, same block as the shop footer (style.css .fcomm). */
+.lp-ftr h4{color:#fff;font-size:15px}
+.lp-ftr .fcomm{margin-top:28px}
