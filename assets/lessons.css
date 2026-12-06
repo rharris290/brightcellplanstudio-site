@@ -1,0 +1,69 @@
+/* Free Excel Lessons page + homepage teaser */
+.ls-hero{position:relative;overflow:hidden;background:var(--dark);color:#fff;padding:72px 0 80px}
+.ls-hero:before{content:"";position:absolute;right:-12%;top:-40%;width:720px;height:720px;background:radial-gradient(circle,rgba(194,59,212,.5),transparent 62%)}
+.ls-hero:after{content:"";position:absolute;left:-200px;bottom:-340px;width:640px;height:640px;background:radial-gradient(circle,rgba(109,61,245,.55),transparent 62%)}
+.ls-hero .wrap{position:relative;z-index:1}
+.ls-hero .eyebrow{color:#ffb547}
+.ls-hero h1{font-size:clamp(36px,5.4vw,68px);margin:14px 0 18px;color:#fff;max-width:16ch}
+.ls-hero .lead{color:#d6d0ef;font-size:19px;max-width:620px;margin:0 0 16px}
+.ls-cadence{display:inline-block;font-weight:700;font-size:14px;color:#ffb547;margin:0 0 28px}
+.ls-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.ls-hero .btn.ghost{color:#fff}
+
+.ls-lesson{padding:64px 0 24px}
+.ls-lesson-h{margin-bottom:22px}
+.ls-ep{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--a1);margin:0 0 8px}
+.ls-lesson h2{font-size:clamp(26px,3.4vw,40px);margin:0 0 12px}
+.ls-lesson .ls-desc{color:var(--muted);font-size:17px;max-width:720px;margin:0 0 18px}
+
+.lesson-player{position:relative;width:100%;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#120f26;box-shadow:0 32px 70px -24px rgba(20,17,43,.55),0 0 0 1px rgba(20,17,43,.08)}
+.lesson-player img,.lesson-player iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;display:block}
+.lesson-play{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer}
+.lesson-play:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,15,38,0) 45%,rgba(18,15,38,.45) 100%)}
+.lesson-play-btn{position:absolute;z-index:1;left:50%;top:50%;width:86px;height:86px;margin:-43px 0 0 -43px;border-radius:50%;background:var(--grad);box-shadow:0 16px 36px -8px rgba(109,61,245,.85);display:grid;place-items:center;transition:transform .2s}
+.lesson-play-btn:before{content:"";width:0;height:0;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff;margin-left:4px}
+.lesson-play:hover .lesson-play-btn,.lesson-play:focus-visible .lesson-play-btn{transform:scale(1.08)}
+.lesson-play:focus-visible{outline:3px solid #fff;outline-offset:-6px}
+
+.ls-file-cta{margin-top:22px}
+.ls-more{padding:12px 0 40px}
+.ls-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.ls-card .ls-ep{margin-top:14px}
+.ls-card h3{font-size:22px;margin:0 0 8px}
+.ls-card .ls-desc{font-size:15px;margin:0 0 12px}
+.ls-next{padding:8px 0 48px}
+.ls-next p{color:var(--muted);font-size:17px;max-width:640px}
+
+.ls-shop{padding:24px 0 80px;border-top:1px solid var(--line)}
+.ls-shop .sh{margin-top:36px}
+.ls-shop .grid{grid-template-columns:repeat(4,1fr)}
+.ls-shop .card .price{display:none} /* prices stay on the product pages so this block cannot go stale */
+.ls-shop-links{display:flex;flex-wrap:wrap;gap:18px;margin-top:22px;font-weight:700}
+.ls-shop-links a{color:var(--a1);text-decoration:none}
+.ls-shop-links a:hover{text-decoration:underline}
+
+/* Homepage teaser */
+.hb-lessons{padding-top:48px}
+.hb-lessons-card{display:grid;grid-template-columns:1.05fr 1fr;gap:36px;align-items:center;background:linear-gradient(120deg,#f1ecff,#ffeef5 70%,#fff6e8);border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:0 24px 50px -30px rgba(40,20,110,.45)}
+.hb-lessons-media{position:relative;display:block;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#120f26;text-decoration:none;box-shadow:0 20px 40px -20px rgba(18,15,38,.55)}
+.hb-lessons-media img{width:100%;height:100%;object-fit:cover}
+.hb-lessons-media:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,15,38,0) 50%,rgba(18,15,38,.4) 100%)}
+.hb-lessons-play{position:absolute;z-index:1;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:var(--grad);box-shadow:0 14px 28px -8px rgba(109,61,245,.85);display:grid;place-items:center;pointer-events:none}
+.hb-lessons-play:before{content:"";width:0;height:0;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #fff;margin-left:3px}
+.hb-lessons-media:hover .hb-lessons-play{transform:scale(1.08)}
+.hb-lessons-copy{padding:8px 12px 8px 4px}
+.hb-lessons-copy h2{font-size:clamp(26px,3.2vw,38px);margin:.2em 0 .4em}
+.hb-lessons-copy p{margin:0 0 18px;color:var(--muted);font-size:16px;max-width:520px}
+.hb-lessons-copy .hb-ctas{margin-top:8px}
+
+@media(max-width:900px){
+  .ls-hero{padding:56px 0 60px}
+  .ls-grid,.ls-shop .grid,.hb-lessons-card{grid-template-columns:1fr}
+  .hb-lessons-copy{padding:8px 4px 4px}
+  .ls-lesson{padding-top:44px}
+}
+@media(max-width:640px){
+  .lesson-play-btn{width:72px;height:72px;margin:-36px 0 0 -36px}
+  .ls-hero h1{font-size:clamp(32px,11vw,44px)}
+  .ls-ctas .btn{width:100%;text-align:center}
+}
