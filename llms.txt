@@ -77,8 +77,8 @@ If a ready-made template is not the right fit, Ricardo takes on custom projects.
 - [Meal Planning for a Busy Week](https://brightcellplanstudio.com/blog/meal-planning-busy-week/): A realistic way to plan the week's dinners: check your calendar, plan five meals not seven, build the grocery list by aisle, and prep once.
 - [How to Use a Digital Planner on an iPad or Samsung Tablet](https://brightcellplanstudio.com/blog/digital-planner-ipad-samsung-tablet/): Pick the right edition for your iPad or Samsung Galaxy Tab, open the planner in a PDF note app, test the links, and build a daily planning habit.
 - [Planning an Event Step by Step](https://brightcellplanstudio.com/blog/plan-an-event-step-by-step/): A calm, step-by-step way to plan a party, shower or gathering: set the basics and budget, shortlist venues, track guests and vendors, and run the day.
+- [Debt Snowball vs Avalanche: Run Your Own Numbers Before You Choose](https://brightcellplanstudio.com/blog/debt-snowball-vs-avalanche/): Compare the debt snowball and avalanche with a worked example, tested Excel and Google Sheets formulas, common mistakes and an honest look at tradeoffs.
 
 ## Free Excel lessons
 
 - [Free Excel Lessons](https://brightcellplanstudio.com/free-excel-lessons/): the Free Excel Basics series from Bright Cell Planners, with a new lesson every Saturday and matching practice files by email.
-- [Debt Snowball vs Avalanche: Run Your Own Numbers Before You Choose](https://brightcellplanstudio.com/blog/debt-snowball-vs-avalanche/): Compare the debt snowball and avalanche with a worked example, tested Excel and Google Sheets formulas, common mistakes and an honest look at tradeoffs.
