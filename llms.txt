@@ -81,3 +81,4 @@ If a ready-made template is not the right fit, Ricardo takes on custom projects.
 ## Free Excel lessons
 
 - [Free Excel Lessons](https://brightcellplanstudio.com/free-excel-lessons/): the Free Excel Basics series from Bright Cell Planners, with a new lesson every Saturday and matching practice files by email.
+- [Debt Snowball vs Avalanche: Run Your Own Numbers Before You Choose](https://brightcellplanstudio.com/blog/debt-snowball-vs-avalanche/): Compare the debt snowball and avalanche with a worked example, tested Excel and Google Sheets formulas, common mistakes and an honest look at tradeoffs.
