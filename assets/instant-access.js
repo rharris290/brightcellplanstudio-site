@@ -26,7 +26,7 @@
       '<p>Your files are ready now. Save each one to your device or cloud storage so you always have it.</p>' +
       '<ul class="ia-list">' + rows + '</ul>' +
       '<p><a class="btn" href="' + esc(j.page) + '" target="_blank" rel="noopener noreferrer">Open your Instant Access page</a></p>' +
-      '<p class="ia-note">We also emailed this private link to you from orders@brightcellplanstudio.com' + (until ? ', and it works until ' + esc(until) : '') + '. Please keep it to yourself; it is for your personal use.</p></div>');
+      '<p class="ia-note">We also emailed this private link to you from orders@brightcellplanstudio.com' + (until ? ', and it works until ' + esc(until) : '') + '. Please keep it to yourself; it is for your personal use.</p><p class="ia-note">Need it again later? Use <a href="https://brightcell-delivery.brightcellplanstudio.workers.dev/my-orders" rel="noopener">My orders</a> and we will email you a private sign-in link.</p></div>');
   }
   function poll() {
     tries++;
