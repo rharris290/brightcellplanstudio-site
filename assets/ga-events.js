@@ -95,6 +95,29 @@
     window.gtag('event', name, params);
   }
 
+  // Product facts for GA4 ecommerce items. Only values that are on the page are used; nothing is invented.
+  function pageProduct() {
+    const nodes = document.querySelectorAll('script[type="application/ld+json"]');
+    for (const node of nodes) {
+      let data;
+      try { data = JSON.parse(node.textContent); } catch (e) { continue; }
+      const list = Array.isArray(data) ? data : [data];
+      for (const item of list) if (item && item['@type'] === 'Product') return item;
+    }
+    return null;
+  }
+
+  function checkoutItem(el, slug, value, shop) {
+    const prod = pageProduct();
+    // item_id is the product slug, the same id the server-side purchase event uses, so funnel reports line up.
+    const item = { item_id: String(slug || ''), quantity: 1 };
+    if (prod && prod.name) item.item_name = String(prod.name);
+    if (shop) item.item_brand = shop;
+    if (prod && prod.category) item.item_category = String(prod.category);
+    if (value != null) item.price = value;
+    return item;
+  }
+
   document.addEventListener('click', (ev) => {
     const link = ev.target && ev.target.closest && ev.target.closest('a[href]');
     if (!link) return;
@@ -117,6 +140,12 @@
         params.currency = 'USD';
       }
       send('buy_click', params);
+      // GA4 standard begin_checkout: a real person pressed Buy Now. Skipped for scripted clicks and automated browsers.
+      if (ev.isTrusted !== false && navigator.webdriver !== true && params.product_slug) {
+        const co = { items: [checkoutItem(link, params.product_slug, value, params.shop)], transport_type: 'beacon' };
+        if (value != null) { co.value = value; co.currency = 'USD'; }
+        send('begin_checkout', co);
+      }
       tagStripeLink(link, url);
     } else {
       send('etsy_click', params);

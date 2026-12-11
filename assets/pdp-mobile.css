@@ -1,0 +1,55 @@
+/* Product page: phone-first layout. Opt-in with <body class="pdp-m">. Desktop is untouched (extras are hidden above 900px). */
+.pdp-m .m-only{display:none}
+.pdp-m .stk{display:none}
+@media(max-width:900px){
+  .pdp-m .m-only{display:block}
+  /* compact, non-sticky header: logo + one swipeable menu row (search stays one tap away on the Spreadsheets hub) */
+  .pdp-m .hdr{position:static}
+  .pdp-m .hdr-in{padding-top:8px;padding-bottom:4px;gap:0}
+  .pdp-m .logo{font-size:18px}.pdp-m .lmark{width:28px;height:28px}
+  .pdp-m .srch{display:none}
+  .pdp-m .nav{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;gap:2px;padding-right:0;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}
+  .pdp-m .nav a{flex:none;padding:6px 10px;font-size:13px}
+  /* image first, then title, price and Buy Now; thumbnails move below the buy block */
+  .pdp-m .prod{display:flex;flex-flow:row wrap;align-items:center;gap:0;padding:10px 16px 20px}
+  .pdp-m .prod>.pimg.gal,.pdp-m .pinfo{display:contents}
+  .pdp-m .prod>.gal>.gstage,.pdp-m .pinfo>*{flex:1 0 100%;min-width:0}
+  .pdp-m .pinfo>.crumb,.pdp-m .pinfo>.badge{flex:0 0 auto}
+  .pdp-m .gstage{order:1;aspect-ratio:16/10;border-radius:16px;box-shadow:0 14px 30px -18px rgba(20,17,43,.45);margin-bottom:12px}
+  .pdp-m .gnav{width:36px;height:36px;font-size:22px}
+  .pdp-m .pinfo>.crumb{order:2}.pdp-m .pinfo>.badge{order:2}.pdp-m .pinfo>h1{order:3}.pdp-m .pinfo>.vp{order:4}.pdp-m .pinfo>.bigprice{order:5}
+  .pdp-m .pinfo>.valnote{order:6}.pdp-m .pinfo>.taxnote{order:7}.pdp-m .pinfo>.chips{order:8}.pdp-m .pinfo>a.buynow{order:9}
+  .pdp-m .pinfo>.etsyalt{order:10}.pdp-m .gthumbs{order:11;flex:1 0 100%;min-width:0;margin:0 0 14px}
+  .pdp-m .pinfo>.incl{order:12}.pdp-m .pinfo>.buynote{order:13}.pdp-m .pinfo>.promo{order:14;flex:0 1 auto}.pdp-m .pinfo>.desc{order:15}
+  .pdp-m .glb{order:99}
+  .pdp-m .crumb{display:inline-block;margin:0 8px 0 0;font-size:13px}
+  .pdp-m .pinfo h1{font-size:26px;line-height:1.15;margin:8px 0 6px}
+  .pdp-m .pinfo .vp{margin:0 0 4px;font-size:14.5px;line-height:1.35;color:#3b3b4f}
+  .pdp-m .bigprice{font-size:32px;margin:2px 0 0}
+  .pdp-m .valnote{margin:2px 0 2px;font-size:13.5px}
+  .pdp-m .pinfo .taxnote{margin:0 0 8px;font-size:12.5px}
+  .pdp-m .pinfo>.avail,.pdp-m .pinfo>p.note{display:none}
+  .pdp-m .pinfo .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:0;list-style:none}
+  .pdp-m .pinfo .chips li{font-size:12.5px;font-weight:600;color:#0f7a4a;background:#e9f8f0;border-radius:999px;padding:5px 10px;line-height:1.2}
+  .pdp-m .pinfo .chips li.c2{color:#3b2a7a;background:#f3eefe}
+  .pdp-m .pinfo .btn.lg.buynow{display:block;width:100%;box-sizing:border-box;text-align:center;font-size:18px;padding:16px 20px;margin:0 0 8px!important}
+  .pdp-m .pinfo .etsyalt{margin:0 0 14px}
+  .pdp-m .pinfo .incl{margin:0 0 14px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:#faf8ff}
+  .pdp-m .pinfo .incl h2{font-size:16px;margin:0 0 8px}
+  .pdp-m .pinfo .incl ul{margin:0 0 8px;padding:0;list-style:none}
+  .pdp-m .pinfo .incl li{display:flex;justify-content:space-between;gap:12px;font-size:14px;padding:5px 0;border-bottom:1px dashed #e1daf5}
+  .pdp-m .pinfo .incl li:last-child{border-bottom:0}
+  .pdp-m .pinfo .incl li b{white-space:nowrap}
+  .pdp-m .pinfo .incl p{margin:0;font-size:13px;color:var(--muted)}
+  .pdp-m .pinfo .buynote{font-size:13px}
+  /* sticky Buy Now bar: slides in once the main Buy Now button has scrolled out of view */
+  .pdp-m .stk{display:flex;align-items:center;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line);box-shadow:0 -10px 30px -16px rgba(20,17,43,.35);transform:translateY(110%);transition:transform .2s ease;visibility:hidden}
+  .pdp-m .stk.on{transform:none;visibility:visible}
+  .pdp-m .stk-p{flex:1;min-width:0;line-height:1.2}
+  .pdp-m .stk-p b{display:block;font-size:20px}
+  .pdp-m .stk-p small{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pdp-m .stk .btn{flex:none;padding:14px 24px;font-size:16px;white-space:nowrap}
+  .pdp-m{padding-bottom:78px}
+}
+@media(prefers-reduced-motion:reduce){.pdp-m .stk{transition:none}}
+@media(max-width:900px){.pdp-m .gstage img#gmain{object-fit:cover}}
