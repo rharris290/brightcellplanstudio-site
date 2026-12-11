@@ -4,7 +4,7 @@
 
 Site: https://brightcellplanstudio.com/
 Contact: brightcellplanners@gmail.com
-Catalog: 906 products.
+Catalog: 910 products.
 
 ## About the shop
 
@@ -15,7 +15,7 @@ Catalog: 906 products.
 ## Categories
 
 - [Digital Planners](https://brightcellplanstudio.com/c/digital-planners/): 569 products. Hyperlinked PDFs you write in with a stylus on a tablet. For people who want the feel of a paper planner, with tabs that jump to a month, week or section. Includes e-ink editions when the listing says so.
-- [Spreadsheets](https://brightcellplanstudio.com/c/spreadsheets/): 217 products. Excel and Google Sheets templates for people who would rather type than handwrite and want the math done for them. Households tracking spending, students, freelancers and small businesses.
+- [Spreadsheets](https://brightcellplanstudio.com/c/spreadsheets/): 221 products. Excel and Google Sheets templates for people who would rather type than handwrite and want the math done for them. Households tracking spending, students, freelancers and small businesses.
 - [PowerPoint & Google Slides](https://brightcellplanstudio.com/c/powerpoint/): 66 products. PowerPoint and Google Slides presentation templates and infographic decks, for pitches, reports and talks.
 - [Digital Stickers](https://brightcellplanstudio.com/c/stickers/): 8 products. Pre-cropped PNG planner stickers for digital planners.
 - [Website Templates](https://brightcellplanstudio.com/c/website-templates/): 46 products.
@@ -28,6 +28,15 @@ These are the products currently featured on the home page. Prices and titles co
 - [Everything Mega Spreadsheet Bundle](https://brightcellplanstudio.com/p/everything-mega-bundle-spreadsheet/): Spreadsheets, BrightCellPlanStudio, $44.99
 - [Personal Finance and Budget Spreadsheet Bundle](https://brightcellplanstudio.com/p/personal-finance-budget-bundle-spreadsheet/): Spreadsheets, BrightCellPlanStudio, $17.99
 - [50-30-20 Budget Digital Planner](https://brightcellplanstudio.com/p/50-30-20-budget/): Digital Planners, BrightCellPlanStudio, $8.99
+
+## Excel macro workbooks for Windows (sold on this website only)
+
+These Excel macro workbooks are sold only on brightcellplanstudio.com, with Buy Now checkout. Each needs desktop Excel for Windows with macros enabled. There is no Google Sheets version. After purchase the files are shown on the thank-you page (Instant Access) and also sent by email.
+
+- [Document Control Desk](https://brightcellplanstudio.com/p/document-control-desk/): Track every drawing, spec and report in one Excel register. See what is late, who is holding things up, and send review reminders, transmittal cover sheets and email drafts with one click. Sample and Blank files plus a How-To PDF included. Instant Access. Price $39.99.
+- [Reminders Planner](https://brightcellplanstudio.com/p/reminders-planner/): A reminder system that lives in Excel. Add reminders once, and a pop-up rings you with Done, Snooze and Tomorrow buttons. See your week on a calendar, review how it went, and print an agenda. Sample and Blank files plus a How-To PDF included. Instant Access. Price $24.99.
+- [Bookkeeping Studio Pro](https://brightcellplanstudio.com/p/bookkeeping-studio-pro/): Keep your small business books in one Excel workbook. Enter income, expenses and mileage, bring in your bank CSV, and see monthly, quarterly, annual and five-year dashboards. Five buttons close each month and save a P and L PDF. Sample and Blank files plus How-To PDF. Instant Access. Price $34.99.
+- [Inventory Studio Pro](https://brightcellplanstudio.com/p/inventory-studio-pro/): Know what you have, what is running low and what to order. Log stock in and out in Excel, see on-hand counts, stock value and reorder alerts, and create a low-stock PDF or supplier purchase order with one click. Sample and Blank files plus How-To PDF. Instant Access. Price $29.99.
 
 ## Who the products are for
 
