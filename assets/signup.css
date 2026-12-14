@@ -28,3 +28,5 @@
 .psu>div>span:not(.su2-tag){color:#cfc9ea;font-size:14px;line-height:1.5;display:block;max-width:62ch}
 .psu .su2-form{flex:none;width:440px}
 @media(max-width:860px){.psu{flex-direction:column;align-items:stretch;padding:1.4rem 1.2rem}.psu .su2-form{width:auto}}
+/* Kit security check shown inline when Kit asks for it */
+.su2-guard{width:100%;flex-basis:100%;margin:0;line-height:0}.su2-guard p{margin:0 0 8px;font-weight:700;line-height:1.4;color:#fff}.su2-guard iframe{display:block;vertical-align:top;width:100%;max-width:420px;height:420px;margin:0;border:0;border-radius:12px;background:#fff}.su2-form.guard input,.su2-form.guard button{display:none}
