@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Secure checkout | BrightCellPlanStudio</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/style.css?v=2">
+<style>body.go{min-height:100vh;display:flex;align-items:center;justify-content:center;margin:0;background:var(--bg,#f7f5fc)}.gobox{max-width:440px;margin:24px;padding:34px 30px;background:#fff;border:1px solid var(--line,#e6e1f3);border-radius:20px;box-shadow:0 20px 50px -30px rgba(20,17,43,.35);text-align:center}.gobox .glock{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#18a86414;color:#0f7a4a;margin-bottom:10px}.gobox h1{font-size:22px;margin:4px 0 8px;letter-spacing:-.01em}.gobox p{color:var(--muted,#5d5a73);font-size:15px;margin:0 0 18px;line-height:1.5}.gobox .btn{display:block;width:100%;box-sizing:border-box;font-family:inherit;font-size:16px;padding:16px 20px;cursor:pointer}.gobox .back{display:inline-block;margin-top:14px;font-size:14px;color:var(--a1,#6d3df5);font-weight:600;text-decoration:none}</style>
+</head><body class="go"><main class="gobox">
+<div class="glock"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 1 1 6 0v3H9z"/></svg></div>
+<h1 id="goh">Secure checkout</h1>
+<p><b>Estate Executor Organizer Planner</b><br>Checkout is handled securely by Stripe. The receipt shows &ldquo;Sold through Link&rdquo;.</p>
+<button type="button" id="go" class="btn lg">Continue to secure checkout</button>
+<noscript><a class="btn lg" href="https://buy.stripe.com/bJebIT9ygayV5XP2jucQU11" rel="nofollow noopener">Continue to secure checkout</a></noscript>
+<a class="back" href="../../p/estate-executor-organizer/">&larr; Back to the product</a>
+</main>
+<script>
+(function () {
+  // Hand-off to Stripe checkout. Opens Stripe right away only after a real Buy Now click on this site
+  // (go.js marks it); otherwise it waits for a real tap on the button. Crawlers are kept out by robots.txt.
+  var U = 'https://buy.stripe.com/bJebIT9ygayV5XP2jucQU11', S = 'estate-executor-organizer';
+  function cookie(n) { var m = document.cookie.match(new RegExp('(?:^|;\\s*)' + n + '=([^;]*)')); return m ? decodeURIComponent(m[1]) : ''; }
+  function gaRef() {
+    var m = cookie('_ga').match(/^GA\d\.\d+\.(\d+)\.(\d+)$/); if (!m) return '';
+    var r = 'ga-' + m[1] + '-' + m[2], g = cookie('_ga_0G337QF6YX');
+    var sm = g.match(/^GS1\.\d+\.(\d+)\./) || g.match(/^GS2\.\d+\.s(\d+)/); if (sm) r += '-s' + sm[1];
+    return r;
+  }
+  function dest() {
+    var u = new URL(U), q = new URLSearchParams(location.search).get('client_reference_id');
+    if (!(q && /^[A-Za-z0-9_-]{1,200}$/.test(q))) q = gaRef();
+    if (q) u.searchParams.set('client_reference_id', q);
+    return u.href;
+  }
+  function human() { return navigator.webdriver !== true; }
+  var fresh = false;
+  try {
+    var t = (localStorage.getItem('bc_go') || '').split('|');
+    fresh = t[0] === S && Date.now() - Number(t[1]) >= 0 && Date.now() - Number(t[1]) < 600000;
+    if (fresh) localStorage.removeItem('bc_go');
+  } catch (e) {}
+  var b = document.getElementById('go');
+  b.addEventListener('click', function (ev) { if (ev.isTrusted && human()) location.replace(dest()); });
+  if (fresh && human()) { document.getElementById('goh').textContent = 'Opening secure checkout\u2026'; location.replace(dest()); }
+})();
+</script>
+</body></html>

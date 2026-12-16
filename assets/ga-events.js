@@ -17,6 +17,11 @@
     return hostOf(url) === 'buy.stripe.com';
   }
 
+  // Buy Now links go through the site's own /go/<slug>/ hand-off page, which then opens Stripe checkout.
+  function isGo(url) {
+    return url.origin === location.origin && /\/go\/[^/]+\/?$/.test(url.pathname);
+  }
+
   function shopFromLink(url) {
     const match = url.pathname.match(/\/shop\/([^/?#]+)/i);
     if (!match) return '';
@@ -124,7 +129,7 @@
     let url;
     try { url = new URL(link.href, location.href); } catch (e) { return; }
     const etsy = isEtsy(url);
-    const stripe = isStripe(url);
+    const stripe = isStripe(url) || isGo(url);
     if (!etsy && !stripe) return;
     const params = {
       product_slug: slugFrom(link),
@@ -140,11 +145,12 @@
         params.currency = 'USD';
       }
       send('buy_click', params);
-      // GA4 standard begin_checkout: a real person pressed Buy Now. Skipped for scripted clicks and automated browsers.
+      // buy_now_click (was begin_checkout until Dec 15, 2026): a real person pressed Buy Now. It is a click, not a loaded
+      // checkout page, so it no longer uses GA4's begin_checkout name. Skipped for scripted clicks and automated browsers.
       if (ev.isTrusted !== false && navigator.webdriver !== true && params.product_slug) {
         const co = { items: [checkoutItem(link, params.product_slug, value, params.shop)], transport_type: 'beacon' };
         if (value != null) { co.value = value; co.currency = 'USD'; }
-        send('begin_checkout', co);
+        send('buy_now_click', co);
       }
       tagStripeLink(link, url);
     } else {
