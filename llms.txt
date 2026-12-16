@@ -106,6 +106,7 @@ If a ready-made template is not the right fit, Ricardo takes on custom projects.
 - [Planning an Event Step by Step](https://brightcellplanstudio.com/blog/plan-an-event-step-by-step/): A calm, step-by-step way to plan a party, shower or gathering: set the basics and budget, shortlist venues, track guests and vendors, and run the day.
 - [Debt Snowball vs Avalanche: Run Your Own Numbers Before You Choose](https://brightcellplanstudio.com/blog/debt-snowball-vs-avalanche/): Compare the debt snowball and avalanche with a worked example, tested Excel and Google Sheets formulas, common mistakes and an honest look at tradeoffs.
 - [Which Budget Planner Should You Pick? 8 Spreadsheets Compared by Who They Fit](https://brightcellplanstudio.com/blog/which-budget-planner-should-you-pick/): Compare 8 BrightCell budget spreadsheets for Excel and Google Sheets, from simple and 50/30/20 to paycheck, envelope and couples, with a best-for table.
+- [How to Track Macros and Calories in a Spreadsheet (Excel or Google Sheets)](https://brightcellplanstudio.com/blog/track-macros-calories-spreadsheet/): Build a macro and calorie tracker in Excel or Google Sheets: target formulas, food library lookups, daily totals, a worked example and common mistakes.
 
 ## Free Excel lessons
 
