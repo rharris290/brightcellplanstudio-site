@@ -41,3 +41,12 @@
 .ap-home-more a{color:var(--a1);text-decoration:none}
 @media(max-width:900px){.ap-app{grid-template-columns:1fr}.ap-app.ap-flip .ap-hero{order:0}.ap-cols{grid-template-columns:1fr 1fr}.ap-cards{grid-template-columns:1fr}.ap-gallery{grid-auto-columns:62%}}
 @media(max-width:600px){.ap-cols{grid-template-columns:1fr}.ap-gallery{grid-auto-columns:68%}}
+
+/* Android now, Apple (iOS) coming soon note (Dec 25, 2026) */
+.ap-platform{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.ap-platform span{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:700;padding:7px 14px;border-radius:999px;line-height:1.2}
+.ap-plat-now{background:#e6f6ee;color:#0f6b4a}
+.ap-plat-now:before{content:"";width:8px;height:8px;border-radius:50%;background:#1fa971}
+.ap-plat-soon{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.ap-plat-soon:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--a3)}
+.ap-home .ap-platform{margin-top:12px}
