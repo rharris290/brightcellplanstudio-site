@@ -87,7 +87,7 @@ main section+.custom{margin-top:90px}
 @media(max-width:720px){.finder .filters{padding:12px;border-radius:18px}.pills{flex-wrap:wrap;gap:8px;row-gap:8px;overflow:visible;margin:0}.chip{flex:none}.psep{flex:none}}
 .finder .filters{min-width:0}.finder .pills{min-width:0;max-width:100%}
 /* product gallery + details */
-.gal{display:flex;flex-direction:column;gap:14px;min-width:0}.gstage{position:relative;border-radius:20px;overflow:hidden;background:#f6f3fd;box-shadow:0 30px 60px -24px rgba(20,17,43,.4);aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+.gal{display:flex;flex-direction:column;gap:14px;min-width:0}.gstage{position:relative;border-radius:20px;overflow:hidden;background:#f6f3fd;box-shadow:0 30px 60px -24px rgba(20,17,43,.4);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
 .gstage picture,.gstage img{width:100%;height:100%}.gstage img{object-fit:contain;display:block;box-shadow:none;border-radius:0;cursor:zoom-in;transition:opacity .2s}.gstage img.ld{opacity:.35}
 .gnav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#14112b;font-size:28px;line-height:1;cursor:pointer;box-shadow:0 6px 18px -6px rgba(20,17,43,.35);opacity:0;transition:opacity .2s;z-index:2}
 .gstage:hover .gnav,.gnav:focus-visible{opacity:1}.gnav.prev{left:12px}.gnav.next{right:12px}
@@ -224,3 +224,39 @@ li .securenote{margin:.15rem 0 .4rem;font-size:12.5px}
 
 /* Android apps (Dec 25, 2026): keep the header on one line at desktop widths with the new Apps nav link */
 @media(min-width:1280px){.nav a,.dd-btn{padding-left:5px;padding-right:5px}.hdr-in{gap:10px}.srch{min-width:160px}}
+/* WB91 mobile conversion fixes 2026-12-26 */
+/* 1. Shorter sticky header on phones: logo row, slim full-width search, menu as one swipeable row (about 100px instead of 232px). */
+@media(max-width:768px){
+.hdr-in{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:12px;row-gap:0;height:auto;padding-top:2px;padding-bottom:0}
+.hdr-in>.logo{grid-column:1;grid-row:1;font-size:18px;padding:4px 0}
+.hdr-in>.logo .lmark{width:28px;height:28px}
+.hdr-in>.srch{grid-column:1/-1;grid-row:2;order:0;flex:none;width:100%;min-width:0;margin:1px 0 2px}
+.hdr-in>.srch input{padding-top:4px;padding-bottom:4px;font-size:16px;height:32px}
+.hdr-in>.nav{grid-column:1/-1;grid-row:3;order:0;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:24px;gap:2px}
+.hdr-in>.nav::-webkit-scrollbar{display:none}
+.hdr-in>.nav a{flex:none;padding:5px 10px;font-size:13.5px}
+.hdr-in>.hsoc{display:none}
+}
+/* 2. Gallery: 4:3 main photo frame (photos stay fully visible, object-fit contain). */
+.gstage{aspect-ratio:4/3}
+/* 3. Gallery prev/next arrows hidden on touch screens and phones (swipe + thumbnails still work); lightbox arrows stay. */
+@media (hover:none),(pointer:coarse),(max-width:768px){.gstage>.gnav{display:none}}
+/* 4. Sticky mobile bottom Buy Now bar on product pages (static HTML, phones only). */
+.mbb{display:none}
+@media(max-width:768px){
+.mbb{display:flex;align-items:center;gap:12px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line);box-shadow:0 -10px 30px -16px rgba(20,17,43,.35)}
+.mbb-p{flex:1;min-width:0;line-height:1.2}
+.mbb-p b{display:block;font-size:20px;font-weight:800;white-space:nowrap}
+.mbb-p b s{font-size:13px;font-weight:600;color:var(--muted);margin-right:4px}
+.mbb-p .ptax{font-size:12px;margin-left:4px}
+.mbb-p small{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mbb .btn{flex:none;padding:14px 20px;font-size:16px;white-space:nowrap;background:linear-gradient(120deg,#6d3df5,#c23bd4 55%,#ff4f8b);color:#fff}
+body.has-mbb{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+}
+/* Second Buy Now after "What's included" on the Ultimate All-in-One Planner 2027 page. */
+.buy2{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;margin:0 auto 40px;padding:20px 24px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 20px 50px -30px rgba(20,17,43,.35)}
+.buy2-t{margin:0;font-size:17px;font-weight:700}
+.buy2-t .bigprice{display:inline-block;font-size:24px;font-weight:800;margin:0 0 0 8px}
+.buy2 .btn{flex:none;white-space:nowrap}
+@media(max-width:560px){.buy2{flex-direction:column;align-items:stretch;text-align:center;padding:18px 16px}.buy2 .btn{display:block;text-align:center}}
+@media(max-width:359px){.buy2 .btn{font-size:16px;padding-left:18px;padding-right:18px}}

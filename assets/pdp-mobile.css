@@ -15,7 +15,7 @@
   .pdp-m .prod>.pimg.gal,.pdp-m .pinfo{display:contents}
   .pdp-m .prod>.gal>.gstage,.pdp-m .pinfo>*{flex:1 0 100%;min-width:0}
   .pdp-m .pinfo>.crumb,.pdp-m .pinfo>.badge{flex:0 0 auto}
-  .pdp-m .gstage{order:1;aspect-ratio:16/10;border-radius:16px;box-shadow:0 14px 30px -18px rgba(20,17,43,.45);margin-bottom:12px}
+  .pdp-m .gstage{order:1;aspect-ratio:4/3;border-radius:16px;box-shadow:0 14px 30px -18px rgba(20,17,43,.45);margin-bottom:12px}
   .pdp-m .gnav{width:36px;height:36px;font-size:22px}
   .pdp-m .pinfo>.crumb{order:2}.pdp-m .pinfo>.badge{order:2}.pdp-m .pinfo>h1{order:3}.pdp-m .pinfo>.vp{order:4}.pdp-m .pinfo>.bigprice{order:5}
   .pdp-m .pinfo>.valnote{order:6}.pdp-m .pinfo>.taxnote{order:7}.pdp-m .pinfo>.chips{order:8}.pdp-m .pinfo>a.buynow{order:9}
@@ -52,4 +52,4 @@
   .pdp-m{padding-bottom:78px}
 }
 @media(prefers-reduced-motion:reduce){.pdp-m .stk{transition:none}}
-@media(max-width:900px){.pdp-m .gstage img#gmain{object-fit:cover}}
+@media(max-width:900px){.pdp-m .gstage img#gmain{object-fit:contain}}
