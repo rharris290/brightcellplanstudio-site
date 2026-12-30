@@ -109,6 +109,7 @@ If a ready-made template is not the right fit, Ricardo takes on custom projects.
 - [Which Budget Planner Should You Pick? 8 Spreadsheets Compared by Who They Fit](https://brightcellplanstudio.com/blog/which-budget-planner-should-you-pick/): Compare 8 BrightCell budget spreadsheets for Excel and Google Sheets, from simple and 50/30/20 to paycheck, envelope and couples, with a best-for table.
 - [How to Track Macros and Calories in a Spreadsheet (Excel or Google Sheets)](https://brightcellplanstudio.com/blog/track-macros-calories-spreadsheet/): Build a macro and calorie tracker in Excel or Google Sheets: target formulas, food library lookups, daily totals, a worked example and common mistakes.
 - [How to Build a Habit Tracker in Excel or Google Sheets (With Streaks and Completion Rates)](https://brightcellplanstudio.com/blog/habit-tracker-spreadsheet-excel-google-sheets/): Build a habit tracker in Excel or Google Sheets: checkboxes, completion rates, streaks, flexible weekly targets, a worked example and common mistakes.
+- [How to Set Up Sinking Funds for 2027 in Excel or Google Sheets](https://brightcellplanstudio.com/blog/sinking-funds-spreadsheet-2027/): Set up sinking funds for 2027 in Excel or Google Sheets, with formulas for monthly savings, a worked example, and a plan for when you fall behind.
 
 ## Free Excel lessons
 
