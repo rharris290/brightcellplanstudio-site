@@ -29,6 +29,15 @@ These are the products currently featured on the home page. Prices and titles co
 - [Personal Finance and Budget Spreadsheet Bundle](https://brightcellplanstudio.com/p/personal-finance-budget-bundle-spreadsheet/): Spreadsheets, BrightCellPlanStudio, $17.99
 - [50-30-20 Budget Digital Planner](https://brightcellplanstudio.com/p/50-30-20-budget/): Digital Planners, BrightCellPlanStudio, $8.99
 
+## Best-selling and popular products
+
+- [Ultimate All-in-One Planner 2027](https://brightcellplanstudio.com/p/ultimate-allinone-planner-2027/): $14.99. A 571-page hyperlinked 2027 digital planner for GoodNotes, Penly and other PDF note apps, with 365 dated daily pages for 2027 and 112 templates in 12 sections (budget, finance, household, travel, work and more). Includes iPad, Android tablet (16:10), iPhone and Android phone, 18-month, undated and printable US Letter and A4 editions, plus 120 covers and 1,290 stickers. Instant Access: website buyers get the files by email within minutes.
+- [Macro & Calorie Tracker](https://brightcellplanstudio.com/p/macro-tracker-spreadsheet/): $12.99. A spreadsheet for Excel and Google Sheets that tracks calories, protein, carbs and fat. Targets calculate from your details, each meal looks up its macros from your Food Library, and the weekly meal plan builds a grocery list by aisle. Includes Light, Dark and filled-in SAMPLE workbooks plus a how-to PDF. Instant Access by email.
+- [Manifestation Journal](https://brightcellplanstudio.com/p/manifestation-journal/): $7.99. An undated 25-page hyperlinked journal for GoodNotes with scripting pages, the 369 Method, moon intentions, a vision board and goal manifesting pages. Includes iPad, Android tablet, phone, dark mode, typeable and printable editions. Instant Access by email.
+- [Nurse Planner](https://brightcellplanstudio.com/p/nurse-work-planner-2027/): $11.99. A 42-page hyperlinked 2027 planner for GoodNotes with monthly shift logs, patient report sheets, a CE credit tracker, a license renewal checklist and an overtime and pay log. Includes iPad, Android tablet, phone, Sunday start, typeable and printable editions. Instant Access by email.
+- [Therapy Journal](https://brightcellplanstudio.com/p/therapy-session-journal/): $9.99. An undated 25-page hyperlinked journal for GoodNotes with pre-session prep, session notes, a homework tracker, CBT thought records, a coping toolbox and a progress review. Includes iPad, Android tablet, phone, dark mode, typeable and printable editions. Instant Access by email.
+- [Free GoodNotes planner sample](https://brightcellplanstudio.com/free/goodnotes-planner/): a free January 2027 sample (16 landscape tablet pages) from the Weekly and Monthly Planner, sent by email when you join the BrightCell list.
+
 ## Excel macro workbooks for Windows (sold on this website only)
 
 These Excel macro workbooks are sold only on brightcellplanstudio.com, with Buy Now checkout. Each needs desktop Excel for Windows with macros enabled. There is no Google Sheets version. After purchase the files are shown on the thank-you page (Instant Access) and also sent by email.
@@ -76,7 +85,8 @@ If a ready-made template is not the right fit, Ricardo takes on custom projects.
 - [Refunds and returns](https://brightcellplanstudio.com/returns.html)
 - [Privacy policy](https://brightcellplanstudio.com/privacy.html)
 - [Terms of sale](https://brightcellplanstudio.com/terms.html)
-- [Android Apps](https://brightcellplanstudio.com/apps/): BrightCell Budget Planner and BrightCell Meal Planner for Android, available on Google Play. Free to start, with an optional $9.99 one-time Premium unlock. No account required, no ads, works offline.
+- [BrightCell Budget Planner for Android](https://brightcellplanstudio.com/apps/#budget-planner): Android app on Google Play for tracking spending, monthly budgets, bills, savings goals and debt, with "left to spend" for each category. Free to start, with an optional $9.99 one-time Premium unlock and no subscription. No account required, no ads, works offline. Available on Android now; Apple (iOS) coming soon.
+- [BrightCell Meal Planner for Android](https://brightcellplanstudio.com/apps/#meal-planner): Android app on Google Play for planning breakfast, lunch, dinner and snacks for each day, with recipes and a pantry, and an automatic grocery list sorted by aisle. Free to start, with an optional $9.99 one-time Premium unlock and no subscription. No account required, no ads, works offline. Available on Android now; Apple (iOS) coming soon.
 
 ## Best page for each common question
 
@@ -95,6 +105,10 @@ If a ready-made template is not the right fit, Ricardo takes on custom projects.
 - Can I get a custom spreadsheet or planner made? [https://brightcellplanstudio.com/custom.html](https://brightcellplanstudio.com/custom.html)
 - How do I get my files after I buy? [https://brightcellplanstudio.com/shipping.html](https://brightcellplanstudio.com/shipping.html)
 - What is the refund policy? [https://brightcellplanstudio.com/returns.html](https://brightcellplanstudio.com/returns.html)
+- Which digital planner includes daily pages for all of 2027 on iPad, Android and phone? [https://brightcellplanstudio.com/p/ultimate-allinone-planner-2027/](https://brightcellplanstudio.com/p/ultimate-allinone-planner-2027/)
+- Where can I get a macro and calorie tracker for Excel or Google Sheets? [https://brightcellplanstudio.com/p/macro-tracker-spreadsheet/](https://brightcellplanstudio.com/p/macro-tracker-spreadsheet/)
+- Is there a budget app with no subscription? [https://brightcellplanstudio.com/apps/#budget-planner](https://brightcellplanstudio.com/apps/#budget-planner)
+- Is there a meal planner app that makes a grocery list? [https://brightcellplanstudio.com/apps/#meal-planner](https://brightcellplanstudio.com/apps/#meal-planner)
 
 ## Blog
 

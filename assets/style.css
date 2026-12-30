@@ -260,3 +260,12 @@ body.has-mbb{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
 .buy2 .btn{flex:none;white-space:nowrap}
 @media(max-width:560px){.buy2{flex-direction:column;align-items:stretch;text-align:center;padding:18px 16px}.buy2 .btn{display:block;text-align:center}}
 @media(max-width:359px){.buy2 .btn{font-size:16px;padding-left:18px;padding-right:18px}}
+
+/* ai-push-2026-12-30 */
+.buyer-summary{margin:.6rem 0 .8rem;font-size:16px;line-height:1.5}
+.free-ult-choice{margin:1.2rem 0;padding:1rem 1.2rem;border:1px solid var(--line,#e5e0d8);border-radius:14px}
+.free-ult-choice h3{margin:0 0 .4rem}
+.app-link,.cross-ult{margin:1rem 0}
+.ap-faq{margin:2rem auto}
+.ap-faq details{border-bottom:1px solid var(--line,#e5e0d8);padding:.6rem 0}
+.ap-faq summary{cursor:pointer;font-weight:700}
